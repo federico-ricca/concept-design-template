@@ -1,0 +1,29 @@
+name: Idea or method proposal
+description: Suggest a change to the workflow, the templates or how Concept Design is applied.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What is missing, awkward or wrong today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Which files would change, and how?
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Fit with Concept Design
+      description: |
+        How does this relate to concept independence, one purpose per concept,
+        or composition through syncs? Cite sources if relevant.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

@@ -1,0 +1,54 @@
+name: Workflow problem
+description: A phase, command, template or the auditor doesn't work as described.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! This tracker is for the **template itself**.
+        Questions about your own project's design are better asked in Discussions.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Phase file (phases/*.md)
+        - Slash command (.claude/commands/*.md)
+        - concept-auditor agent
+        - Concept / sync / ADR template
+        - CLAUDE.md rules
+        - Primer / README
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: phase
+    attributes:
+      label: Phase and command
+      placeholder: "e.g. phase 2, /specify Labeling"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What Claude Code did, or what is wrong in the file.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Create a project from the template
+        2. Fill in project/*.md with ...
+        3. Run /gate
+  - type: input
+    id: version
+    attributes:
+      label: Claude Code version and model
+      placeholder: "output of `claude --version`, model name"
