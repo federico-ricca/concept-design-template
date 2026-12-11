@@ -9,6 +9,12 @@ your own project.
 
 ## [Unreleased]
 
+### Changed
+
+- `.gitignore` now excludes `.claude/settings.local.json`, logs and editor folders.
+- `project/04-constraints.md` suggests allowed dependency licenses.
+- README links point to `federico-ricca/concept-design-template`; Code of Conduct has a contact address.
+
 ## [0.1.0] - 2026-12-11
 
 ### Added

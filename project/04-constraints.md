@@ -64,7 +64,7 @@
 | Item | Rule |
 |---|---|
 | Adding a dependency | free / ask first / allow-list only |
-| Licenses allowed |  |
+| Licenses allowed | e.g. MIT, Apache-2.0, BSD-2/3-Clause, ISC; ask before copyleft (GPL, AGPL, LGPL) |
 | Pinning / lockfile policy |  |
 | Vulnerability scanning |  |
 

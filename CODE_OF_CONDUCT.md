@@ -10,7 +10,7 @@ constructive feedback gracefully, and don't harass anyone.
 ## Reporting
 
 To report unacceptable behavior, contact the maintainer at
-**<CONTACT EMAIL>**. All reports will be reviewed promptly and handled
+**f.ricca@modernsoftwaredesign.net**. All reports will be reviewed promptly and handled
 confidentially.
 
 ## Enforcement

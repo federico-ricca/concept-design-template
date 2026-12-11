@@ -9,7 +9,7 @@ concept discovery, concept specification, composition, planning, build and
 verification. Nothing moves to the next phase until you approve it.
 
 [![License: MIT-0](https://img.shields.io/badge/license-MIT--0-blue.svg)](LICENSE)
-[![Use this template](https://img.shields.io/badge/GitHub-Use%20this%20template-2ea44f?logo=github)](https://github.com/<owner>/concept-design-template/generate)
+[![Use this template](https://img.shields.io/badge/GitHub-Use%20this%20template-2ea44f?logo=github)](https://github.com/federico-ricca/concept-design-template/generate)
 
 ---
 
@@ -22,7 +22,7 @@ verification. Nothing moves to the next phase until you approve it.
 
 1. Create a new repository from this template. Either:
    - click **Use this template** on GitHub, or
-   - run `gh repo create my-app --template <owner>/concept-design-template --private --clone`, or
+   - run `gh repo create my-app --template federico-ricca/concept-design-template --private --clone`, or
    - copy this folder into an empty repository.
 
    Then delete the files that are only about the template (see

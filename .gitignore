@@ -6,3 +6,11 @@ dist/
 build/
 target/
 .DS_Store
+
+# Claude Code personal settings (never commit)
+.claude/settings.local.json
+
+# Logs and editor files
+*.log
+.idea/
+.vscode/

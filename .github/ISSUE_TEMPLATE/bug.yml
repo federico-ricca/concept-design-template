@@ -6,7 +6,6 @@ body:
     attributes:
       value: |
         Thanks for reporting! This tracker is for the **template itself**.
-        Questions about your own project's design are better asked in Discussions.
   - type: dropdown
     id: area
     attributes:
